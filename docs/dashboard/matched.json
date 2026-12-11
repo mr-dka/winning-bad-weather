@@ -1,0 +1,406 @@
+{
+ "rows": [
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 7.7503,
+   "expected": null,
+   "ci_low": 3.2924,
+   "ci_high": 11.7368
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 8079.5519,
+   "expected": 7498.4034,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Take rate change",
+   "unit": "pts",
+   "value": 0.9881,
+   "expected": null,
+   "ci_low": -0.3743,
+   "ci_high": 2.8054
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Take rate",
+   "unit": "%",
+   "value": 25.2268,
+   "expected": 24.2387,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Driver pay change",
+   "unit": "$",
+   "value": -1.0493,
+   "expected": null,
+   "ci_low": -1.3757,
+   "ci_high": -0.691
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Average driver pay",
+   "unit": "$",
+   "value": 19.0664,
+   "expected": 20.1157,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Wait change",
+   "unit": "min",
+   "value": 0.4478,
+   "expected": null,
+   "ci_low": 0.1891,
+   "ci_high": 0.7919
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Wait to arrival",
+   "unit": "min",
+   "value": 4.528,
+   "expected": 4.0803,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 6.1639,
+   "expected": null,
+   "ci_low": 0.7463,
+   "ci_high": 12.9983
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 21556.1366,
+   "expected": 20304.5896,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Take rate change",
+   "unit": "pts",
+   "value": 0.4198,
+   "expected": null,
+   "ci_low": -0.5309,
+   "ci_high": 1.1576
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Take rate",
+   "unit": "%",
+   "value": 21.8947,
+   "expected": 21.4749,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Driver pay change",
+   "unit": "$",
+   "value": -0.6247,
+   "expected": null,
+   "ci_low": -1.2704,
+   "ci_high": 0.2081
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Average driver pay",
+   "unit": "$",
+   "value": 21.1722,
+   "expected": 21.7969,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Wait change",
+   "unit": "min",
+   "value": 0.4398,
+   "expected": null,
+   "ci_low": 0.1655,
+   "ci_high": 0.785
+  },
+  {
+   "band": "Light rain",
+   "company": "Uber",
+   "metric": "Wait to arrival",
+   "unit": "min",
+   "value": 5.1075,
+   "expected": 4.6677,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Yellow taxi",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 7.7853,
+   "expected": null,
+   "ci_low": 1.2919,
+   "ci_high": 16.1661
+  },
+  {
+   "band": "Light rain",
+   "company": "Yellow taxi",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 5135.1257,
+   "expected": 4764.2159,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Light rain",
+   "company": "Lyft",
+   "metric": "Share of extra trips",
+   "unit": "%",
+   "value": 31.71,
+   "expected": 26.9698,
+   "ci_low": 13.4459,
+   "ci_high": 80.9612
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 13.224,
+   "expected": null,
+   "ci_low": 6.001,
+   "ci_high": 18.5282
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 8487.24,
+   "expected": 7495.9708,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Take rate change",
+   "unit": "pts",
+   "value": 5.4122,
+   "expected": null,
+   "ci_low": 2.6541,
+   "ci_high": 8.1421
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Take rate",
+   "unit": "%",
+   "value": 29.3902,
+   "expected": 23.9781,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Driver pay change",
+   "unit": "$",
+   "value": -1.985,
+   "expected": null,
+   "ci_low": -2.4764,
+   "ci_high": -1.643
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Average driver pay",
+   "unit": "$",
+   "value": 18.1173,
+   "expected": 20.1023,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Wait change",
+   "unit": "min",
+   "value": 1.4142,
+   "expected": null,
+   "ci_low": 0.7168,
+   "ci_high": 2.2341
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Wait to arrival",
+   "unit": "min",
+   "value": 5.451,
+   "expected": 4.0368,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 18.8489,
+   "expected": null,
+   "ci_low": 8.6403,
+   "ci_high": 30.8045
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 24025.26,
+   "expected": 20214.9632,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Take rate change",
+   "unit": "pts",
+   "value": 2.2838,
+   "expected": null,
+   "ci_low": 0.8701,
+   "ci_high": 3.155
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Take rate",
+   "unit": "%",
+   "value": 24.0299,
+   "expected": 21.7461,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Driver pay change",
+   "unit": "$",
+   "value": -0.1254,
+   "expected": null,
+   "ci_low": -1.2361,
+   "ci_high": 1.0333
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Average driver pay",
+   "unit": "$",
+   "value": 21.7182,
+   "expected": 21.8436,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Wait change",
+   "unit": "min",
+   "value": 1.3222,
+   "expected": null,
+   "ci_low": 0.8211,
+   "ci_high": 1.7805
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Uber",
+   "metric": "Wait to arrival",
+   "unit": "min",
+   "value": 5.8802,
+   "expected": 4.5579,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Yellow taxi",
+   "metric": "Demand change",
+   "unit": "%",
+   "value": 25.2203,
+   "expected": null,
+   "ci_low": 10.8763,
+   "ci_high": 41.387
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Yellow taxi",
+   "metric": "Trips per hour",
+   "unit": "trips",
+   "value": 5928.42,
+   "expected": 4734.3904,
+   "ci_low": 0.0,
+   "ci_high": 0.0
+  },
+  {
+   "band": "Moderate/heavy rain",
+   "company": "Lyft",
+   "metric": "Share of extra trips",
+   "unit": "%",
+   "value": 20.6447,
+   "expected": 27.0506,
+   "ci_low": 10.0892,
+   "ci_high": 38.2906
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dashboard.py",
+   "value": "\"\"\"Export the files behind the Winning Bad Weather dashboard (python3 run.py export).\n\n  docs/dashboard/hourly.csv   one row per local hour x company (Uber, Lyft, Yellow taxi) x pickup borough:\n                              sums and their counts, so any filter can recompute rates without averaging averages\n  docs/dashboard/zones.csv    one row per pickup zone x company (Uber, Lyft) x weather (dry, rain)\n  docs/dashboard/matched.json rain vs matched dry hours (same month, clock hour, day type), with 95% day-bootstrap\n                              intervals - the D6 method from pipeline/analyze.py; {rows, meta} with this file's code\n\nAll read from gold (fact_zone_hour + dimensions); nothing here changes the warehouse.\n\"\"\"\nimport json\nfrom pathlib import Path\n\nimport pandas as pd\n\nfrom . import analyze, config\n\nOUT = config.ROOT / \"docs\" / \"dashboard\"\n\nHOURLY_SQL = \"\"\"\nSELECT strftime(w.hour_local, '%Y-%m-%d %H:00') AS hour,\n       d.month_name[1:3] AS month,\n       CASE WHEN d.is_weekend OR coalesce(d.is_holiday, false) THEN 'Weekend/holiday' ELSE 'Weekday' END AS day_type,\n       h.time_band, f.hour_key AS hour_of_day,\n       w.rain_band_analysis AS rain, round(w.precip_mm, 1) AS precip_mm, round(w.temp_c, 1) AS temp_c,\n       w.is_heat::INT AS heat,\n       s.company,\n       CASE WHEN z.borough IN ('Manhattan', 'Brooklyn', 'Queens', 'Bronx', 'Staten Island') THEN z.borough\n            ELSE 'Other/unknown' END AS borough,\n       sum(f.trip_count) AS trips,\n       round(sum(f.base_fare_sum), 2) AS fare, sum(f.base_fare_count) AS fare_n,\n       round(sum(f.driver_pay_sum), 2) AS pay, sum(f.driver_pay_count) AS pay_n,\n       sum(f.negative_take_count) AS neg, sum(f.below_floor_count) AS below, sum(f.floor_trip_count) AS floor_n,\n       sum(f.wait_to_arrival_sec_sum) AS wait_s, sum(f.wait_to_arrival_count) AS wait_n,\n       sum(f.wav_trip_count) AS wav\nFROM gold.fact_zone_hour f\nJOIN gold.dim_weather_hour w USING (weather_hour_key)\nJOIN gold.dim_date d USING (date_key)\nJOIN gold.dim_hour h USING (hour_key)\nJOIN gold.dim_service s USING (service_key)\nJOIN gold.dim_zone z ON z.zone_key = f.pu_zone_key\nWHERE s.company IN ('Uber', 'Lyft', 'Yellow taxi') AND w.weather_hour_key > 0\nGROUP BY ALL\nORDER BY hour, company, borough\n\"\"\"\n\nZONES_SQL = \"\"\"\nWITH hrs AS (\n    SELECT CASE WHEN rain_band_analysis = 'dry' THEN 'Dry' ELSE 'Rain' END AS weather, count(*) AS hours\n    FROM gold.dim_weather_hour\n    WHERE hour_local IN (SELECT DISTINCT w.hour_local FROM gold.fact_zone_hour f\n                         JOIN gold.dim_weather_hour w USING (weather_hour_key) WHERE w.weather_hour_key > 0)\n    GROUP BY 1)\nSELECT z.zone_key, z.zone_name AS zone, z.borough, z.is_airport::INT AS airport, z.is_crz_approx::INT AS crz,\n       s.company,\n       CASE WHEN w.rain_band_analysis = 'dry' THEN 'Dry' ELSE 'Rain' END AS weather,\n       any_value(hrs.hours) AS hours,\n       sum(f.trip_count) AS trips,\n       round(sum(f.base_fare_sum), 2) AS fare, round(sum(f.driver_pay_sum), 2) AS pay, sum(f.driver_pay_count) AS pay_n,\n       sum(f.wait_to_arrival_sec_sum) AS wait_s, sum(f.wait_to_arrival_count) AS wait_n\nFROM gold.fact_zone_hour f\nJOIN gold.dim_weather_hour w USING (weather_hour_key)\nJOIN gold.dim_service s USING (service_key)\nJOIN gold.dim_zone z ON z.zone_key = f.pu_zone_key\nJOIN hrs ON hrs.weather = CASE WHEN w.rain_band_analysis = 'dry' THEN 'Dry' ELSE 'Rain' END\nWHERE s.company IN ('Uber', 'Lyft') AND w.weather_hour_key > 0 AND z.zone_key > 0\nGROUP BY ALL\nORDER BY z.zone_key, s.company, weather\n\"\"\"\n\nBAND_NAME = {\"light\": \"Light rain\", \"moderate_or_heavy\": \"Moderate/heavy rain\"}\n\n\ndef _matched_rows(con):\n    hourly = con.sql(analyze.HOURLY_SQL.format(zone_col=\"'all'\")).df()\n    hourly[\"off_day\"] = hourly[\"off_day\"].astype(bool)\n    wet = analyze._matched(hourly, [\"company\", \"zone_group\"])\n    rows = []\n\n    def add(band, company, metric, unit, value, expected, ci):\n        rows.append({\"band\": BAND_NAME[band], \"company\": company, \"metric\": metric, \"unit\": unit,\n                     \"value\": round(float(value), 4), \"expected\": None if expected is None else round(float(expected), 4),\n                     \"ci_low\": round(float(ci[0]), 4), \"ci_high\": round(float(ci[1]), 4)})\n\n    for band in analyze.BANDS:\n        for c in analyze.COMPANIES:\n            w = wet[(wet[\"company\"] == c) & (wet[\"band\"] == band)]\n            s = analyze._summarize(w)\n            ci = analyze._bootstrap(w, lambda x: x[\"trips\"].sum() / x[\"b_trips\"].sum() - 1)\n            add(band, c, \"Demand change\", \"%\", 100 * s[\"demand_uplift\"], None, 100 * ci)\n            add(band, c, \"Trips per hour\", \"trips\", s[\"trips_per_hour\"], s[\"expected_per_hour\"], (0, 0))\n            if c == \"Yellow taxi\":\n                continue\n            ci = analyze._bootstrap(w, lambda x: 100 * ((1 - x[\"pay\"].sum() / x[\"fare\"].sum()) - (\n                1 - (x[\"pay_n\"] * x[\"b_pay_per\"]).sum() / (x[\"fare_n\"] * x[\"b_fare_per\"]).sum())))\n            add(band, c, \"Take rate change\", \"pts\", 100 * (s[\"take_rate\"] - s[\"expected_take_rate\"]), None, ci)\n            add(band, c, \"Take rate\", \"%\", 100 * s[\"take_rate\"], 100 * s[\"expected_take_rate\"], (0, 0))\n            ci = analyze._bootstrap(w, lambda x: x[\"pay\"].sum() / x[\"pay_n\"].sum()\n                                    - (x[\"pay_n\"] * x[\"b_pay_per\"]).sum() / x[\"pay_n\"].sum())\n            add(band, c, \"Driver pay change\", \"$\", s[\"avg_pay\"] - s[\"expected_avg_pay\"], None, ci)\n            add(band, c, \"Average driver pay\", \"$\", s[\"avg_pay\"], s[\"expected_avg_pay\"], (0, 0))\n            ci = analyze._bootstrap(w, lambda x: (x[\"wait_s\"].sum() / x[\"wait_n\"].sum()\n                                                  - (x[\"wait_n\"] * x[\"b_wait\"]).sum() / x[\"wait_n\"].sum()) / 60)\n            add(band, c, \"Wait change\", \"min\", s[\"wait_min\"] - s[\"expected_wait_min\"], None, ci)\n            add(band, c, \"Wait to arrival\", \"min\", s[\"wait_min\"], s[\"expected_wait_min\"], (0, 0))\n        wl = wet[(wet[\"company\"] == \"Lyft\") & (wet[\"band\"] == band)]\n        wu = wet[(wet[\"company\"] == \"Uber\") & (wet[\"band\"] == band)]\n        both = pd.concat([wl, wu])  # same row order as analyze.py, so the bootstrap draws match D6\n        share = analyze._lyft_share_of_extra(wl, wu)\n        ci = analyze._bootstrap(both, lambda x: analyze._lyft_share_of_extra(x[x[\"company\"] == \"Lyft\"],\n                                                                             x[x[\"company\"] == \"Uber\"]))\n        normal = wl[\"b_trips\"].sum() / (wl[\"b_trips\"].sum() + wu[\"b_trips\"].sum())\n        add(band, \"Lyft\", \"Share of extra trips\", \"%\", 100 * share, 100 * normal, 100 * ci)\n    return rows\n\n\ndef build(con):\n    OUT.mkdir(parents=True, exist_ok=True)\n    con.sql(HOURLY_SQL).write_csv(str(OUT / \"hourly.csv\"))\n    con.sql(ZONES_SQL).write_csv(str(OUT / \"zones.csv\"))\n    rows = _matched_rows(con)\n    meta = [\n        {\"label\": \"export_dashboard.py\", \"value\": Path(__file__).read_text(), \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"analyze.py (matching and bootstrap)\", \"value\": Path(analyze.__file__).read_text(),\n         \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"data/warehouse.duckdb, gold.fact_zone_hour, June-September 2026\"},\n        {\"label\": \"Method\", \"value\": \"Each wet hour vs dry hours of the same month, clock hour and day type; \"\n                                     f\"95% interval from {analyze.N_BOOT} resamples of rainy days (seed {analyze.SEED})\"},\n    ]\n    (OUT / \"matched.json\").write_text(json.dumps({\"rows\": rows, \"meta\": meta}, indent=1))\n    return [OUT / \"hourly.csv\", OUT / \"zones.csv\", OUT / \"matched.json\"]\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "analyze.py (matching and bootstrap)",
+   "value": "\"\"\"D6: three example queries against the gold star schema, with charts.\n\nRaw band averages are confounded: rain hours are not spread evenly over the day, the week or the summer. Every wet\nhour is therefore compared with the dry hours of the same month, the same clock hour and the same day type\n(weekday vs weekend/holiday) - a matched baseline. Uncertainty comes from a day-level bootstrap: rainy days are\nresampled with replacement, because hours inside one storm are not independent.\n\nOutput: docs/D6_ANALYSIS.md and docs/d6/*.png (python3 run.py analyze).\n\"\"\"\nfrom datetime import datetime\n\nimport matplotlib\nimport numpy as np\nimport pandas as pd\n\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt  # noqa: E402\n\nfrom . import config  # noqa: E402\nfrom .profile import _md  # noqa: E402\n\nOUT_DIR = config.ROOT / \"docs\" / \"d6\"\nREPORT = config.ROOT / \"docs\" / \"D6_ANALYSIS.md\"\nCOMPANIES = [\"Lyft\", \"Uber\", \"Yellow taxi\"]\nCOLORS = {\"Uber\": \"#000000\", \"Lyft\": \"#FF00BF\", \"Yellow taxi\": \"#F2B705\"}\nBANDS = [\"light\", \"moderate_or_heavy\"]\nSHORT = {\"light\": \"light\", \"moderate_or_heavy\": \"mod/heavy\"}\nBAND_LABEL = {\"dry\": \"Dry\", \"light\": \"Light rain\", \"moderate_or_heavy\": \"Moderate/heavy rain\"}\nCELL = [\"month\", \"hour_key\", \"off_day\"]\nN_BOOT = 1000\nSEED = 667\n\n# Query 1-3 all start from this one star join: fact_zone_hour -> weather hour, date, service (and zone for Q3).\nHOURLY_SQL = \"\"\"\nSELECT w.hour_local, w.rain_band_analysis AS band, d.date_key, d.month, f.hour_key, h.time_band,\n       (d.is_weekend OR coalesce(d.is_holiday, false)) AS off_day,\n       s.company, {zone_col} AS zone_group,\n       sum(f.trip_count)              AS trips,\n       sum(f.trip_minutes_sum)        AS minutes,\n       sum(f.base_fare_sum)           AS fare,\n       sum(f.base_fare_count)         AS fare_n,\n       sum(f.driver_pay_sum)          AS pay,\n       sum(f.driver_pay_count)        AS pay_n,\n       sum(f.negative_take_count)     AS neg,\n       sum(f.below_floor_count)       AS below,\n       sum(f.floor_trip_count)        AS floor_n,\n       sum(f.wait_to_arrival_sec_sum) AS wait_s,\n       sum(f.wait_to_arrival_count)   AS wait_n\nFROM gold.fact_zone_hour f\nJOIN gold.dim_weather_hour w USING (weather_hour_key)\nJOIN gold.dim_date d USING (date_key)\nJOIN gold.dim_hour h USING (hour_key)\nJOIN gold.dim_service s USING (service_key)\nJOIN gold.dim_zone z ON z.zone_key = f.pu_zone_key\nWHERE s.company IN ('Uber', 'Lyft', 'Yellow taxi') AND w.weather_hour_key > 0\nGROUP BY ALL\n\"\"\"\n\n\nDECOMP_SQL = \"\"\"\nSELECT s.company, w.rain_band_analysis AS band,\n       count(*) AS trips,\n       avg(f.base_fare) AS base_fare, avg(f.driver_pay) AS driver_pay,\n       avg(f.base_fare - f.driver_pay) AS platform_take,\n       avg(coalesce(f.tolls, 0)) AS tolls, avg(coalesce(f.cbd_congestion_fee, 0)) AS cbd_fee,\n       avg(coalesce(f.congestion_surcharge, 0)) AS congestion_surcharge, avg(coalesce(f.airport_fee, 0)) AS airport_fee,\n       avg(coalesce(f.tips, 0)) AS tips,\n       100 * (1 - sum(f.driver_pay) / sum(f.base_fare)) AS take_rate_pct,\n       100 * avg(f.is_negative_take) AS negative_take_pct\nFROM gold.fact_trip f\nJOIN gold.dim_service s USING (service_key)\nJOIN gold.dim_weather_hour w USING (weather_hour_key)\nWHERE s.company IN ('Uber', 'Lyft') AND w.weather_hour_key > 0\nGROUP BY 1, 2\nORDER BY 1 DESC, 2  -- dry, light, moderate_or_heavy sort alphabetically\n\"\"\"\n\nYELLOW_SQL = \"\"\"\nSELECT w.rain_band_analysis AS band,\n       count(*) AS yellow_trips,\n       100 * avg((f.request_source IS NOT NULL)::INT) AS app_booked_pct,           -- Flex Fare, any app\n       100 * avg(coalesce(f.request_source = 'HV0003', false)::INT) AS via_uber_pct,  -- NULL = street hail\n       100 * avg(coalesce(f.request_source = 'HV0005', false)::INT) AS via_lyft_pct,\n       100 * sum((f.request_source = 'HV0005')::INT)\n           / nullif(sum((f.request_source IN ('HV0003', 'HV0005'))::INT), 0) AS lyft_share_of_uber_lyft_bookings_pct\nFROM gold.fact_trip f\nJOIN gold.dim_service s USING (service_key)\nJOIN gold.dim_weather_hour w USING (weather_hour_key)\nWHERE s.company = 'Yellow taxi' AND w.weather_hour_key > 0\nGROUP BY 1\nORDER BY 1\n\"\"\"\n\n\ndef _save(fig, name):\n    OUT_DIR.mkdir(parents=True, exist_ok=True)\n    fig.tight_layout()\n    fig.savefig(OUT_DIR / name, dpi=150)\n    plt.close(fig)\n    return f\"![{name}](d6/{name})\"\n\n\ndef _matched(df, keys):\n    \"\"\"Attach the matched dry baseline to every wet hour. keys = grouping beyond the matching cell.\"\"\"\n    num = [\"trips\", \"minutes\", \"fare\", \"fare_n\", \"pay\", \"pay_n\", \"neg\", \"below\", \"floor_n\", \"wait_s\", \"wait_n\"]\n    dry = df[df[\"band\"] == \"dry\"]\n    base = dry.groupby(keys + CELL)[num].sum()\n    base[\"dry_hours\"] = dry.groupby(keys + CELL)[\"hour_local\"].nunique()\n    # Per-hour baseline rates in the cell.\n    b = pd.DataFrame(index=base.index)\n    b[\"b_trips\"] = base[\"trips\"] / base[\"dry_hours\"]\n    b[\"b_fare_per\"] = base[\"fare\"] / base[\"fare_n\"]\n    b[\"b_pay_per\"] = base[\"pay\"] / base[\"pay_n\"]\n    b[\"b_neg\"] = base[\"neg\"] / base[\"pay_n\"]\n    b[\"b_below\"] = base[\"below\"] / base[\"floor_n\"]\n    b[\"b_wait\"] = base[\"wait_s\"] / base[\"wait_n\"]\n    b[\"b_ppm\"] = base[\"pay\"] / base[\"minutes\"]\n    b[\"dry_hours\"] = base[\"dry_hours\"]\n    wet = df[df[\"band\"] != \"dry\"].merge(b.reset_index(), on=keys + CELL, how=\"inner\")\n    return wet\n\n\ndef _summarize(wet):\n    \"\"\"Matched comparison for one set of wet hours (already filtered to one company/band/group).\"\"\"\n    s = wet.sum(numeric_only=True)\n    w_fare = (wet[\"fare_n\"] * wet[\"b_fare_per\"]).sum()\n    w_pay = (wet[\"pay_n\"] * wet[\"b_pay_per\"]).sum()\n    out = {\n        \"wet_hours\": wet[\"hour_local\"].nunique(),\n        \"trips_per_hour\": s[\"trips\"] / wet[\"hour_local\"].nunique(),\n        \"expected_per_hour\": s[\"b_trips\"] / wet[\"hour_local\"].nunique(),\n        \"demand_uplift\": s[\"trips\"] / s[\"b_trips\"] - 1,\n    }\n    if s[\"pay_n\"] > 0:\n        out.update({\n            \"take_rate\": 1 - s[\"pay\"] / s[\"fare\"],\n            \"expected_take_rate\": 1 - w_pay / w_fare,\n            \"avg_pay\": s[\"pay\"] / s[\"pay_n\"],\n            \"expected_avg_pay\": w_pay / s[\"pay_n\"],\n            \"avg_fare\": s[\"fare\"] / s[\"fare_n\"],\n            \"expected_avg_fare\": w_fare / s[\"fare_n\"],\n            \"neg_share\": s[\"neg\"] / s[\"pay_n\"],\n            \"expected_neg_share\": (wet[\"pay_n\"] * wet[\"b_neg\"]).sum() / s[\"pay_n\"],\n            \"below_share\": s[\"below\"] / s[\"floor_n\"],\n            \"expected_below_share\": (wet[\"floor_n\"] * wet[\"b_below\"]).sum() / s[\"floor_n\"],\n        })\n    if s[\"pay_n\"] > 0 and s[\"minutes\"] > 0:\n        out.update({\n            \"pay_per_min\": s[\"pay\"] / s[\"minutes\"],\n            \"expected_pay_per_min\": (wet[\"minutes\"] * wet[\"b_ppm\"]).sum() / s[\"minutes\"],\n        })\n    if s[\"wait_n\"] > 0:\n        out.update({\n            \"wait_min\": s[\"wait_s\"] / s[\"wait_n\"] / 60,\n            \"expected_wait_min\": (wet[\"wait_n\"] * wet[\"b_wait\"]).sum() / s[\"wait_n\"] / 60,\n        })\n    return out\n\n\ndef _bootstrap(wet, stat, n=N_BOOT, seed=SEED):\n    \"\"\"95% interval for stat(wet) by resampling rainy days (date_key) with replacement.\"\"\"\n    rng = np.random.default_rng(seed)\n    days = np.sort(wet[\"date_key\"].unique())  # sorted: query row order is not fixed, the draws must be\n    groups = {d: g for d, g in wet.groupby(\"date_key\")}\n    vals = []\n    for _ in range(n):\n        pick = rng.choice(days, size=len(days), replace=True)\n        vals.append(stat(pd.concat([groups[d] for d in pick], ignore_index=True)))\n    return np.nanpercentile(vals, [2.5, 97.5])\n\n\ndef _lyft_share_of_extra(wet_l, wet_u):\n    extra_l = wet_l[\"trips\"].sum() - wet_l[\"b_trips\"].sum()\n    extra_u = wet_u[\"trips\"].sum() - wet_u[\"b_trips\"].sum()\n    return extra_l / (extra_l + extra_u)\n\n\ndef _slower_boroughs(q3b):\n    p = q3b.pivot(index=\"borough\", columns=\"company\", values=\"wait_min\")\n    slower = p[p[\"Lyft\"] > p[\"Uber\"]]\n    if slower.empty:\n        return \"Lyft is faster than Uber in rain in every borough.\"\n    parts = [f\"{b} ({r['Lyft']:.2f} vs {r['Uber']:.2f} min)\" for b, r in slower.iterrows()]\n    return (\"Lyft keeps its lead in rain everywhere except \" + \", \".join(parts)\n            + \", where its waits rise most against matched dry hours.\")\n\n\ndef build(con):\n    hourly = con.sql(HOURLY_SQL.format(zone_col=\"'all'\")).df()\n    by_boro = con.sql(HOURLY_SQL.format(zone_col=\"z.borough\")).df()\n    for d in (hourly, by_boro):\n        d[\"off_day\"] = d[\"off_day\"].astype(bool)\n    wet = _matched(hourly, [\"company\", \"zone_group\"])\n\n    out = []\n    add = out.append\n    add(\"# D6 \u2014 Information delivery examples: does rain help Lyft or Uber?\")\n    add(\"\")\n    add(\"Client: Lyft, NYC Marketplace Strategy team. Each output names its user, the question it answers and the \"\n        \"gold tables it reads. They are examples of what the warehouse delivers, not a statistical study.\")\n    add(\"\")\n    add(\"| # | Output | User | Question | Gold tables |\")\n    add(\"|---|---|---|---|---|\")\n    add(\"| 1 | Rain demand share | Head of Marketplace Strategy | When rain raises demand, who picks up the extra trips? | fact_zone_hour, dim_weather_hour, dim_date, dim_hour, dim_service |\")\n    add(\"| 2 | Take rate and pay in rain | Pricing, Driver Ops | How much of each fare does Lyft keep in rain, and what happens to driver pay? | fact_zone_hour, dim_weather_hour, dim_service, dim_pay_rule |\")\n    add(\"| 3 | Waits in rain, by borough | Rider Experience | Does Lyft still reach riders faster in rain, and where does it slip? | fact_zone_hour, dim_weather_hour, dim_service, dim_zone |\")\n    add(\"| 4 | Rain pay-gap view | Driver Operations lead | Does Uber pay more per trip-minute than Lyft in rain, where, and how many trips fall below the TLC minimum? | fact_zone_hour, dim_service, dim_weather_hour, dim_zone, dim_hour, dim_pay_rule |\")\n    add(\"| 5 | Wait-spike chart by time of day | Rider Experience analyst | How much do waits rise in rainy peak hours? | fact_zone_hour, dim_hour, dim_service, dim_weather_hour |\")\n    add(\"| 6 | Take-rate decomposition | Pricing manager | Where does each fare go, wet vs dry; how many trips are negative-take? | fact_trip, dim_service, dim_weather_hour |\")\n    add(\"| 7 | Who books the yellow cabs (bonus) | Head of Marketplace Strategy | What share of yellow trips do Uber and Lyft book, and does it rise in rain? | fact_trip, dim_service, dim_weather_hour |\")\n    add(\"\")\n    add(f\"Generated by `python3 run.py analyze` on {datetime.now():%Y-%m-%d %H:%M} from `data/warehouse.duckdb` \"\n        \"(gold star schema). June\u2013September 2026, Central Park weather, HVFHV trips by platform plus yellow taxi as a \"\n        \"reference.\")\n    add(\"\")\n    add(\"**Method.** A raw dry-vs-rain average mixes rain with everything else that changes demand: rain hours are \"\n        \"not spread evenly over the clock, the week or the summer. Each wet hour is therefore compared with the \"\n        \"*matched baseline*: the dry hours of the **same month, same clock hour and same day type** (weekday vs \"\n        \"weekend/holiday). Trips are summed over wet hours and divided by the baseline's expected trips; take rate, \"\n        \"driver pay and waits are compared with the baseline value weighted by the wet hours' own trip mix. 95% \"\n        f\"intervals come from resampling rainy **days** with replacement ({N_BOOT:,} draws), because the hours of one \"\n        \"storm are not independent. Every wet hour found at least one matched dry hour.\")\n    add(\"\")\n    add(\"Rain bands (NWS, mm per hour, latest routine report): light < 2.5; moderate \u2265 2.5 and heavy > 7.6 are \"\n        \"merged because there are only 10 heavy hours.\")\n    add(\"\")\n\n    # ---------------- Query 1: demand ----------------\n    add(\"## Query 1 \u2014 When rain raises demand, who picks up the extra trips?\")\n    add(\"\")\n    add(\"Users: Marketplace Strategy. Star join: `fact_zone_hour` \u2192 `dim_weather_hour`, `dim_date`, `dim_hour`, \"\n        \"`dim_service`.\")\n    add(\"\")\n    add(\"```sql\")\n    add(\"-- per company and local hour; the matched baseline is applied in Python (pipeline/analyze.py)\")\n    add(HOURLY_SQL.format(zone_col=\"'all'\").strip())\n    add(\"```\")\n    add(\"\")\n    rows = []\n    for band in BANDS:\n        for c in COMPANIES:\n            w = wet[(wet[\"company\"] == c) & (wet[\"band\"] == band)]\n            s = _summarize(w)\n            lo, hi = _bootstrap(w, lambda x: x[\"trips\"].sum() / x[\"b_trips\"].sum() - 1)\n            rows.append({\"band\": BAND_LABEL[band], \"company\": c, \"wet_hours\": s[\"wet_hours\"],\n                         \"trips_per_hour\": s[\"trips_per_hour\"], \"expected_per_hour\": s[\"expected_per_hour\"],\n                         \"uplift_pct\": 100 * s[\"demand_uplift\"], \"ci_low\": 100 * lo, \"ci_high\": 100 * hi})\n    q1 = pd.DataFrame(rows)\n    raw = con.sql(\"\"\"SELECT company, rain_band_analysis AS band, trips_per_hour FROM gold.v_metrics_by_rain\n                     WHERE company IN ('Uber', 'Lyft', 'Yellow taxi')\"\"\").df()\n    raw_up = {}\n    for c in COMPANIES:\n        r = raw[raw[\"company\"] == c].set_index(\"band\")[\"trips_per_hour\"]\n        for band in BANDS:\n            raw_up[(BAND_LABEL[band], c)] = 100 * (r[band] / r[\"dry\"] - 1)\n    q1[\"raw_uplift_pct\"] = [raw_up[(b, c)] for b, c in zip(q1[\"band\"], q1[\"company\"])]\n    add(_md(q1, \"{:,.1f}\"))\n    add(\"\")\n    add(\"`uplift_pct` = matched change in trips per hour vs comparable dry hours, with its 95% interval. \"\n        \"`raw_uplift_pct` = the naive comparison from `gold.v_metrics_by_rain`, for contrast.\")\n    add(\"\")\n\n    share_rows = []\n    for band in BANDS:\n        wl = wet[(wet[\"company\"] == \"Lyft\") & (wet[\"band\"] == band)]\n        wu = wet[(wet[\"company\"] == \"Uber\") & (wet[\"band\"] == band)]\n        base_share = wl[\"b_trips\"].sum() / (wl[\"b_trips\"].sum() + wu[\"b_trips\"].sum())\n        wet_share = wl[\"trips\"].sum() / (wl[\"trips\"].sum() + wu[\"trips\"].sum())\n        extra = _lyft_share_of_extra(wl, wu)\n        both = pd.concat([wl, wu])\n        lo, hi = _bootstrap(both, lambda x: _lyft_share_of_extra(x[x[\"company\"] == \"Lyft\"],\n                                                                 x[x[\"company\"] == \"Uber\"]))\n        share_rows.append({\"band\": BAND_LABEL[band], \"lyft_share_expected_pct\": 100 * base_share,\n                           \"lyft_share_actual_pct\": 100 * wet_share, \"lyft_share_of_extra_trips_pct\": 100 * extra,\n                           \"ci_low\": 100 * lo, \"ci_high\": 100 * hi})\n    q1s = pd.DataFrame(share_rows)\n    add(\"Lyft's share of Uber + Lyft trips, and of the *extra* trips rain creates:\")\n    add(\"\")\n    add(_md(q1s, \"{:,.1f}\"))\n    add(\"\")\n\n    fig, ax = plt.subplots(figsize=(7, 3.6))\n    x = np.arange(len(BANDS))\n    width = 0.26\n    for i, c in enumerate(COMPANIES):\n        d = q1[q1[\"company\"] == c]\n        ax.bar(x + (i - 1) * width, d[\"uplift_pct\"], width, color=COLORS[c], label=c,\n               yerr=[d[\"uplift_pct\"] - d[\"ci_low\"], d[\"ci_high\"] - d[\"uplift_pct\"]], capsize=3,\n               edgecolor=\"#333333\", linewidth=0.5)\n    ax.axhline(0, color=\"#999999\", linewidth=0.8)\n    ax.set_xticks(x, [BAND_LABEL[b] for b in BANDS])\n    ax.set_ylabel(\"Trips per hour vs matched dry hours (%)\")\n    ax.set_title(\"Query 1 - Demand uplift in rain (95% day-bootstrap interval)\", fontsize=10)\n    ax.legend(frameon=False, fontsize=8)\n    add(_save(fig, \"q1_demand_uplift.png\"))\n    add(\"\")\n\n    # ---------------- Query 2: take rate and driver pay ----------------\n    add(\"## Query 2 \u2014 In rain, how much of each fare does Lyft keep, and what happens to driver pay?\")\n    add(\"\")\n    add(\"Users: Pricing and Driver Ops. Same star join; measures `base_fare_sum`, `driver_pay_sum`, \"\n        \"`negative_take_count`, `below_floor_count` (floor from `dim_pay_rule`, Type 2). Take rate = 1 \u2212 driver pay \"\n        \"\u00f7 base fare (glossary); a ratio, so it is computed from sums, never averaged.\")\n    add(\"\")\n    rows = []\n    for band in BANDS:\n        for c in [\"Lyft\", \"Uber\"]:\n            w = wet[(wet[\"company\"] == c) & (wet[\"band\"] == band)]\n            s = _summarize(w)\n\n            def take_gap(x):\n                return 100 * ((1 - x[\"pay\"].sum() / x[\"fare\"].sum())\n                              - (1 - (x[\"pay_n\"] * x[\"b_pay_per\"]).sum() / (x[\"fare_n\"] * x[\"b_fare_per\"]).sum()))\n            lo, hi = _bootstrap(w, take_gap)\n            rows.append({\"band\": BAND_LABEL[band], \"company\": c,\n                         \"avg_fare\": s[\"avg_fare\"], \"expected_fare\": s[\"expected_avg_fare\"],\n                         \"avg_driver_pay\": s[\"avg_pay\"], \"expected_pay\": s[\"expected_avg_pay\"],\n                         \"take_rate_pct\": 100 * s[\"take_rate\"], \"expected_take_pct\": 100 * s[\"expected_take_rate\"],\n                         \"take_change_pts\": 100 * (s[\"take_rate\"] - s[\"expected_take_rate\"]),\n                         \"ci_low\": lo, \"ci_high\": hi,\n                         \"neg_take_pct\": 100 * s[\"neg_share\"], \"expected_neg_pct\": 100 * s[\"expected_neg_share\"],\n                         \"below_floor_pct\": 100 * s[\"below_share\"],\n                         \"expected_below_pct\": 100 * s[\"expected_below_share\"]})\n    q2 = pd.DataFrame(rows)\n    add(_md(q2, \"{:,.2f}\"))\n    add(\"\")\n    add(\"`expected_*` = the matched dry baseline. `take_change_pts` = percentage-point change in take rate vs that \"\n        \"baseline, with its 95% interval. Below-floor share is an indicator only: TLC assesses minimum pay over \"\n        \"more than one trip.\")\n    add(\"\")\n\n    fig, axes = plt.subplots(1, 2, figsize=(9, 3.6))\n    for ax, (col, exp, title, unit) in zip(axes, [\n            (\"take_rate_pct\", \"expected_take_pct\", \"Take rate\", \"%\"),\n            (\"avg_driver_pay\", \"expected_pay\", \"Average driver pay per trip\", \"$\")]):\n        labels, i = [], 0\n        for band in BANDS:\n            for c in [\"Lyft\", \"Uber\"]:\n                r = q2[(q2[\"band\"] == BAND_LABEL[band]) & (q2[\"company\"] == c)].iloc[0]\n                ax.bar(i - 0.2, r[exp], 0.4, color=\"#DDDDDD\", edgecolor=\"#888888\",\n                       label=\"Matched dry baseline\" if i == 0 else None)\n                ax.bar(i + 0.2, r[col], 0.4, color=COLORS[c], label=None)\n                labels.append(f\"{c}\\n{SHORT[band]}\")\n                i += 1\n        ax.set_xticks(range(len(labels)), labels, fontsize=8)\n        ax.set_title(title, fontsize=10)\n        ax.set_ylabel(unit)\n    axes[0].legend(frameon=False, fontsize=8, loc=\"upper left\")\n    fig.suptitle(\"Query 2 - Rain vs matched dry hours (grey = baseline, colour = rain)\", fontsize=10)\n    add(_save(fig, \"q2_take_rate_pay.png\"))\n    add(\"\")\n\n    # ---------------- Query 3: waits ----------------\n    add(\"## Query 3 \u2014 Does Lyft still reach riders faster than Uber when it rains, and where does it slip?\")\n    add(\"\")\n    add(\"Users: Rider Experience. Same star join plus `dim_zone` (pickup borough); measure \"\n        \"`wait_to_arrival_sec_sum \u00f7 wait_to_arrival_count` (request \u2192 driver on scene; outliers and scheduled rides \"\n        \"already blanked in silver).\")\n    add(\"\")\n    rows = []\n    for band in BANDS:\n        for c in [\"Lyft\", \"Uber\"]:\n            w = wet[(wet[\"company\"] == c) & (wet[\"band\"] == band)]\n            s = _summarize(w)\n            lo, hi = _bootstrap(w, lambda x: (x[\"wait_s\"].sum() / x[\"wait_n\"].sum()\n                                              - (x[\"wait_n\"] * x[\"b_wait\"]).sum() / x[\"wait_n\"].sum()) / 60)\n            rows.append({\"band\": BAND_LABEL[band], \"company\": c, \"wait_min\": s[\"wait_min\"],\n                         \"expected_wait_min\": s[\"expected_wait_min\"],\n                         \"change_min\": s[\"wait_min\"] - s[\"expected_wait_min\"], \"ci_low\": lo, \"ci_high\": hi,\n                         \"change_pct\": 100 * (s[\"wait_min\"] / s[\"expected_wait_min\"] - 1)})\n    q3 = pd.DataFrame(rows)\n    add(_md(q3, \"{:,.2f}\"))\n    add(\"\")\n\n    wet_b = _matched(by_boro[by_boro[\"company\"].isin([\"Lyft\", \"Uber\"])], [\"company\", \"zone_group\"])\n    rows = []\n    for (c, boro), w in wet_b.groupby([\"company\", \"zone_group\"]):\n        if boro in (\"Unknown\", \"N/A\", \"EWR\") or w[\"wait_n\"].sum() < 20000:\n            continue\n        s = _summarize(w)\n        rows.append({\"borough\": boro, \"company\": c, \"wet_hours\": s[\"wet_hours\"],\n                     \"wait_min\": s[\"wait_min\"], \"expected_wait_min\": s[\"expected_wait_min\"],\n                     \"change_pct\": 100 * (s[\"wait_min\"] / s[\"expected_wait_min\"] - 1)})\n    q3b = pd.DataFrame(rows).sort_values([\"borough\", \"company\"])\n    add(\"All rain (light + moderate/heavy) by pickup borough:\")\n    add(\"\")\n    add(_md(q3b, \"{:,.2f}\"))\n    add(\"\")\n\n    fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.6), gridspec_kw={\"width_ratios\": [1, 1.6]})\n    ax = axes[0]\n    i, labels = 0, []\n    for band in BANDS:\n        for c in [\"Lyft\", \"Uber\"]:\n            r = q3[(q3[\"band\"] == BAND_LABEL[band]) & (q3[\"company\"] == c)].iloc[0]\n            ax.bar(i - 0.2, r[\"expected_wait_min\"], 0.4, color=\"#DDDDDD\", edgecolor=\"#888888\",\n                   label=\"Matched dry baseline\" if i == 0 else None)\n            ax.bar(i + 0.2, r[\"wait_min\"], 0.4, color=COLORS[c])\n            labels.append(f\"{c}\\n{SHORT[band]}\")\n            i += 1\n    ax.set_xticks(range(len(labels)), labels, fontsize=8)\n    ax.set_ylabel(\"Minutes, request to driver on scene\")\n    ax.set_title(\"Wait to arrival\", fontsize=10)\n    ax.legend(frameon=False, fontsize=8, loc=\"upper left\")\n    ax = axes[1]\n    boros = sorted(q3b[\"borough\"].unique())\n    x = np.arange(len(boros))\n    for j, c in enumerate([\"Lyft\", \"Uber\"]):\n        d = q3b[q3b[\"company\"] == c].set_index(\"borough\").reindex(boros)\n        ax.bar(x + (j - 0.5) * 0.38, d[\"change_pct\"], 0.38, color=COLORS[c], label=c)\n    ax.axhline(0, color=\"#999999\", linewidth=0.8)\n    ax.set_xticks(x, boros, fontsize=8)\n    ax.set_ylabel(\"Wait vs matched dry hours (%)\")\n    ax.set_title(\"All rain, by pickup borough\", fontsize=10)\n    ax.legend(frameon=False, fontsize=8)\n    fig.suptitle(\"Query 3 - Rider waits in rain\", fontsize=10)\n    add(_save(fig, \"q3_waits.png\"))\n    add(\"\")\n\n    # ---------------- Findings (numbers filled from the tables above) ----------------\n    def g(df, band, c, col):\n        return df[(df[\"band\"] == BAND_LABEL[band]) & (df[\"company\"] == c)].iloc[0][col]\n\n\n    # ---------------- Output 4: Driver Ops - rain pay-gap view ----------------\n    add(\"## Output 4 \u2014 Driver Operations: the rain pay-gap view\")\n    add(\"\")\n    add(\"User: Driver Operations lead. Question: does Uber pay drivers more per minute of trip than Lyft when it \"\n        \"rains, where, and how many trips fall below the TLC minimum? Tables: `fact_zone_hour` (driver_pay_sum, \"\n        \"trip_minutes_sum, below_floor_count) \u00b7 `dim_service` \u00b7 `dim_weather_hour` \u00b7 `dim_zone` \u00b7 `dim_hour` \u00b7 \"\n        \"`dim_pay_rule` (through the stored `min_pay_floor`). Pay per trip-minute = driver pay \u00f7 trip minutes; \"\n        \"there are no driver IDs, so this is never called earnings.\")\n    add(\"\")\n    rows = []\n    for band in BANDS:\n        for c in [\"Lyft\", \"Uber\"]:\n            w = wet[(wet[\"company\"] == c) & (wet[\"band\"] == band)]\n            s = _summarize(w)\n            lo, hi = _bootstrap(w, lambda x: x[\"pay\"].sum() / x[\"minutes\"].sum()\n                                - (x[\"minutes\"] * x[\"b_ppm\"]).sum() / x[\"minutes\"].sum())\n            rows.append({\"band\": BAND_LABEL[band], \"company\": c, \"pay_per_min\": s[\"pay_per_min\"],\n                         \"expected_pay_per_min\": s[\"expected_pay_per_min\"],\n                         \"change\": s[\"pay_per_min\"] - s[\"expected_pay_per_min\"], \"ci_low\": lo, \"ci_high\": hi,\n                         \"below_floor_pct\": 100 * s[\"below_share\"],\n                         \"expected_below_pct\": 100 * s[\"expected_below_share\"]})\n    q4 = pd.DataFrame(rows)\n    add(_md(q4, \"{:,.3f}\"))\n    add(\"\")\n    add(\"`pay_per_min` in dollars per trip-minute; `change` vs the matched dry baseline with its 95% interval.\")\n    add(\"\")\n    pb = by_boro[by_boro[\"company\"].isin([\"Lyft\", \"Uber\"])].copy()\n    pb[\"weather\"] = np.where(pb[\"band\"] == \"dry\", \"Dry\", \"Rain\")\n    pg = pb.groupby([\"zone_group\", \"company\", \"weather\"])[[\"pay\", \"minutes\"]].sum().reset_index()\n    pg[\"ppm\"] = pg[\"pay\"] / pg[\"minutes\"]\n    pv = pg.pivot_table(index=\"zone_group\", columns=[\"company\", \"weather\"], values=\"ppm\")\n    pv = pv[[i in (\"Manhattan\", \"Brooklyn\", \"Queens\", \"Bronx\", \"Staten Island\") for i in pv.index]]\n    q4b = pd.DataFrame({\"borough\": pv.index,\n                        \"Lyft dry\": pv[(\"Lyft\", \"Dry\")].values, \"Lyft rain\": pv[(\"Lyft\", \"Rain\")].values,\n                        \"Uber dry\": pv[(\"Uber\", \"Dry\")].values, \"Uber rain\": pv[(\"Uber\", \"Rain\")].values})\n    q4b[\"Uber minus Lyft, rain ($/min)\"] = q4b[\"Uber rain\"] - q4b[\"Lyft rain\"]\n    add(\"Driver pay per trip-minute by pickup borough (raw, all rain hours):\")\n    add(\"\")\n    add(_md(q4b, \"{:,.3f}\"))\n    add(\"\")\n    fig, ax = plt.subplots(figsize=(7.5, 3.4))\n    labels, xs = [], []\n    for i, r in enumerate(q4.itertuples()):\n        band_key = [k for k, v in BAND_LABEL.items() if v == r.band][0]\n        ax.bar(i, r.change, 0.6, color=COLORS[r.company],\n               yerr=[[r.change - r.ci_low], [r.ci_high - r.change]], capsize=4, ecolor=\"#555555\")\n        ax.text(i, (r.ci_high if r.change >= 0 else r.ci_low) + (0.004 if r.change >= 0 else -0.008),\n                f\"{r.change:+.3f}\", ha=\"center\", fontsize=8)\n        labels.append(f\"{r.company}\\n{SHORT[band_key]}\")\n    ax.axhline(0, color=\"#999999\", linewidth=0.8)\n    ax.set_xticks(range(len(labels)), labels, fontsize=8)\n    ax.set_ylabel(\"$ per trip-minute vs matched dry\")\n    ax.margins(y=0.25)\n    ax.set_title(\"Output 4 - Change in driver pay per trip-minute in rain (95% interval)\", fontsize=10)\n    add(_save(fig, \"q4_pay_per_minute.png\"))\n    add(\"\")\n\n    # ---------------- Output 5: Rider Experience - wait spike in peak hours ----------------\n    add(\"## Output 5 \u2014 Rider Experience: the wait-spike chart by time of day\")\n    add(\"\")\n    add(\"User: Rider Experience analyst. Question: how much do arrival waits rise in rainy peak hours, Lyft vs \"\n        \"Uber? Tables: `fact_zone_hour` (wait_to_arrival_sec_sum, wait_to_arrival_count) \u00b7 `dim_hour` (time band) \u00b7 \"\n        \"`dim_service` \u00b7 `dim_weather_hour`. All rain (light + moderate/heavy) against matched dry hours.\")\n    add(\"\")\n    rows = []\n    for tb in [\"Overnight\", \"AM peak\", \"Midday\", \"PM peak\", \"Evening\"]:\n        for c in [\"Lyft\", \"Uber\"]:\n            w = wet[(wet[\"company\"] == c) & (wet[\"time_band\"] == tb)]\n            if w[\"wait_n\"].sum() == 0:\n                continue\n            s = _summarize(w)\n            rows.append({\"time_band\": tb, \"company\": c, \"rain_hours\": s[\"wet_hours\"], \"wait_min\": s[\"wait_min\"],\n                         \"expected_wait_min\": s[\"expected_wait_min\"],\n                         \"change_pct\": 100 * (s[\"wait_min\"] / s[\"expected_wait_min\"] - 1)})\n    q5 = pd.DataFrame(rows)\n    add(_md(q5, \"{:,.2f}\"))\n    add(\"\")\n    fig, ax = plt.subplots(figsize=(7.5, 3.4))\n    tbs = list(dict.fromkeys(q5[\"time_band\"]))\n    x = np.arange(len(tbs))\n    for j, c in enumerate([\"Lyft\", \"Uber\"]):\n        d = q5[q5[\"company\"] == c].set_index(\"time_band\").reindex(tbs)\n        ax.bar(x + (j - 0.5) * 0.38, d[\"change_pct\"], 0.38, color=COLORS[c], label=c)\n        for xi, v in zip(x, d[\"change_pct\"]):\n            ax.text(xi + (j - 0.5) * 0.38, v + 0.5, f\"{v:+.0f}%\", ha=\"center\", fontsize=8)\n    ax.axhline(0, color=\"#999999\", linewidth=0.8)\n    ax.set_xticks(x, tbs, fontsize=8)\n    ax.set_ylabel(\"Wait vs matched dry hours (%)\")\n    ax.legend(frameon=False, fontsize=8)\n    ax.set_title(\"Output 5 - Rain wait spike by time of day\", fontsize=10)\n    add(_save(fig, \"q5_wait_spike_by_time.png\"))\n    add(\"\")\n\n    # ---------------- Output 6: Pricing - take-rate decomposition ----------------\n    add(\"## Output 6 \u2014 Pricing: take-rate decomposition, wet vs dry\")\n    add(\"\")\n    add(\"User: Pricing manager. Question: what share of each Uber or Lyft fare goes to the driver, what the \"\n        \"platform keeps, and what is passed through (tolls, CBD fee, congestion surcharge, airport fee), in dry and \"\n        \"rainy hours; how many trips are negative-take? Tables: `fact_trip` (atomic, 104M rows) \u00b7 `dim_service` \u00b7 \"\n        \"`dim_weather_hour`. Sales tax and the Black Car Fund fee are in the raw HVFHV file but not loaded to the \"\n        \"warehouse, so they are left out here (roadmap).\")\n    add(\"\")\n    add(\"```sql\")\n    add(DECOMP_SQL.strip())\n    add(\"```\")\n    add(\"\")\n    q6 = con.sql(DECOMP_SQL).df()\n    q6[\"band\"] = q6[\"band\"].map(BAND_LABEL)\n    add(_md(q6, \"{:,.2f}\"))\n    add(\"\")\n    add(\"All amounts are averages per trip in dollars. Platform take = base fare \u2212 driver pay. Tips go to the \"\n        \"driver on top of driver pay.\")\n    add(\"\")\n    comp = [(\"driver_pay\", \"Driver pay\", \"#4C72B0\"), (\"platform_take\", \"Platform take\", \"#C44E52\"),\n            (\"tolls\", \"Tolls\", \"#8C8C8C\"), (\"cbd_fee\", \"CBD fee\", \"#B07AA1\"),\n            (\"congestion_surcharge\", \"Congestion surcharge\", \"#76B7B2\"), (\"airport_fee\", \"Airport fee\", \"#EDC948\")]\n    fig, ax = plt.subplots(figsize=(8, 3.8))\n    labels = [f\"{r.company}\\n{r.band.replace(' rain', '').replace('Moderate/heavy', 'mod/heavy')}\" for r in q6.itertuples()]\n    bottom = np.zeros(len(q6))\n    for col, lab, colr in comp:\n        vals = q6[col].fillna(0).values\n        ax.bar(range(len(q6)), vals, 0.6, bottom=bottom, color=colr, label=lab)\n        bottom += vals\n    for i, r in enumerate(q6.itertuples()):\n        ax.text(i, bottom[i] + 0.3, f\"take {r.take_rate_pct:.1f}%\", ha=\"center\", fontsize=8)\n    ax.set_xticks(range(len(q6)), labels, fontsize=8)\n    ax.set_ylabel(\"$ per trip (rider charges before tax)\")\n    ax.set_ylim(0, bottom.max() * 1.12)\n    ax.legend(frameon=False, fontsize=7, ncol=3, loc=\"upper center\", bbox_to_anchor=(0.5, -0.18))\n    ax.set_title(\"Output 6 - Where each Uber and Lyft fare goes, dry vs rain\", fontsize=10)\n    add(_save(fig, \"q6_take_rate_decomposition.png\"))\n    add(\"\")\n\n    # ---------------- Output 7 (bonus): who books the yellow cabs ----------------\n    add(\"## Output 7 (bonus) \u2014 Head of Marketplace Strategy: who books the yellow cabs?\")\n    add(\"\")\n    add(\"Question: what share of yellow-taxi trips are booked through Uber or Lyft (Flex Fare, `request_source`), \"\n        \"and does it rise in rain? Tables: `fact_trip` (degenerate `request_source`) \u00b7 `dim_service` \u00b7 \"\n        \"`dim_weather_hour`. `request_source` is undocumented by TLC; its values are reported as observed.\")\n    add(\"\")\n    q7 = con.sql(YELLOW_SQL).df()\n    q7[\"band\"] = q7[\"band\"].map(BAND_LABEL)\n    add(_md(q7, \"{:,.2f}\"))\n    add(\"\")\n    mh = \"moderate_or_heavy\"\n    add(\"## What the outputs say\")\n    add(\"\")\n    add(f\"1. **Demand.** In moderate/heavy rain Uber trips run {g(q1, mh, 'Uber', 'uplift_pct'):+.1f}% and Lyft \"\n        f\"{g(q1, mh, 'Lyft', 'uplift_pct'):+.1f}% above comparable dry hours (light rain: Uber \"\n        f\"{g(q1, 'light', 'Uber', 'uplift_pct'):+.1f}%, Lyft {g(q1, 'light', 'Lyft', 'uplift_pct'):+.1f}%). \"\n        f\"Lyft takes {q1s.iloc[1]['lyft_share_of_extra_trips_pct']:.1f}% of the extra Uber+Lyft trips in \"\n        f\"moderate/heavy rain (95% interval {q1s.iloc[1]['ci_low']:.1f}\u2013{q1s.iloc[1]['ci_high']:.1f}%) against a \"\n        f\"normal share of {q1s.iloc[1]['lyft_share_expected_pct']:.1f}%.\")\n    add(f\"2. **Take rate and pay.** In moderate/heavy rain Lyft's take rate is \"\n        f\"{g(q2, mh, 'Lyft', 'take_rate_pct'):.1f}% vs {g(q2, mh, 'Lyft', 'expected_take_pct'):.1f}% expected \"\n        f\"({g(q2, mh, 'Lyft', 'take_change_pts'):+.1f} pts, interval {g(q2, mh, 'Lyft', 'ci_low'):+.1f} to \"\n        f\"{g(q2, mh, 'Lyft', 'ci_high'):+.1f}); Uber's is {g(q2, mh, 'Uber', 'take_rate_pct'):.1f}% vs \"\n        f\"{g(q2, mh, 'Uber', 'expected_take_pct'):.1f}% ({g(q2, mh, 'Uber', 'take_change_pts'):+.1f} pts). \"\n        f\"Lyft's average driver pay is ${g(q2, mh, 'Lyft', 'avg_driver_pay'):.2f} vs \"\n        f\"${g(q2, mh, 'Lyft', 'expected_pay'):.2f} expected; Uber's ${g(q2, mh, 'Uber', 'avg_driver_pay'):.2f} vs \"\n        f\"${g(q2, mh, 'Uber', 'expected_pay'):.2f}.\")\n    add(f\"3. **Waits.** In moderate/heavy rain Lyft riders wait {g(q3, mh, 'Lyft', 'wait_min'):.1f} min \"\n        f\"({g(q3, mh, 'Lyft', 'change_pct'):+.0f}% vs matched dry), Uber riders \"\n        f\"{g(q3, mh, 'Uber', 'wait_min'):.1f} min ({g(q3, mh, 'Uber', 'change_pct'):+.0f}%). \"\n        + _slower_boroughs(q3b))\n    add(\"\")\n    def g2(df, band, c, col):\n        return df[(df[\"band\"] == BAND_LABEL[band]) & (df[\"company\"] == c)].iloc[0][col]\n    q6i = q6.set_index([\"company\", \"band\"])\n    q7i = q7.set_index(\"band\")\n    pk = q5.loc[q5[\"change_pct\"].idxmax()]\n    q4b_max = q4b.loc[q4b[\"Uber minus Lyft, rain ($/min)\"].idxmax()]\n    add(f\"4. **Pay per trip-minute.** In moderate/heavy rain Uber pays ${g2(q4, mh, 'Uber', 'pay_per_min'):.3f} per \"\n        f\"trip-minute vs ${g2(q4, mh, 'Uber', 'expected_pay_per_min'):.3f} expected ({g2(q4, mh, 'Uber', 'change'):+.3f}); \"\n        f\"Lyft ${g2(q4, mh, 'Lyft', 'pay_per_min'):.3f} vs ${g2(q4, mh, 'Lyft', 'expected_pay_per_min'):.3f} \"\n        f\"({g2(q4, mh, 'Lyft', 'change'):+.3f}). The Uber-over-Lyft gap in rain is widest in {q4b_max['borough']} \"\n        f\"(${q4b_max['Uber minus Lyft, rain ($/min)']:.3f} per minute).\")\n    add(f\"5. **Wait spikes.** The largest rain spike is {pk['company']} in the {pk['time_band']} \"\n        f\"({pk['change_pct']:+.0f}% vs matched dry hours).\")\n    ld, lm = q6i.loc[(\"Lyft\", \"Dry\")], q6i.loc[(\"Lyft\", \"Moderate/heavy rain\")]\n    ud, um = q6i.loc[(\"Uber\", \"Dry\")], q6i.loc[(\"Uber\", \"Moderate/heavy rain\")]\n    add(f\"6. **Where the fare goes.** In moderate/heavy rain Lyft keeps ${lm['platform_take']:.2f} per trip \"\n        f\"(dry ${ld['platform_take']:.2f}) while its driver pay falls to ${lm['driver_pay']:.2f} (dry \"\n        f\"${ld['driver_pay']:.2f}); Uber keeps ${um['platform_take']:.2f} (dry ${ud['platform_take']:.2f}). \"\n        f\"Negative-take trips: Uber {ud['negative_take_pct']:.1f}% dry, Lyft {ld['negative_take_pct']:.1f}%. \"\n        \"Raw averages per trip, not matched by hour.\")\n    add(f\"7. **Yellow cabs booked by app.** {q7i.loc['Dry', 'app_booked_pct']:.1f}% of yellow trips in dry hours \"\n        f\"are app-booked Flex Fare trips, {q7i.loc['Moderate/heavy rain', 'app_booked_pct']:.1f}% in moderate/heavy rain; \"\n        f\"Lyft books {q7i.loc['Dry', 'lyft_share_of_uber_lyft_bookings_pct']:.1f}% of the Uber + Lyft bookings in dry hours \"\n        f\"and {q7i.loc['Moderate/heavy rain', 'lyft_share_of_uber_lyft_bookings_pct']:.1f}% in moderate/heavy rain.\")\n    add(\"\")\n    add(\"Caveats: one weather station (Central Park) stands for the whole city; 50 moderate/heavy hours on few days, \"\n        \"so intervals are wide; fares are pre-tax base fares, take rate is not profit; the window is one summer.\")\n    add(\"\")\n    REPORT.write_text(\"\\n\".join(out))\n    return REPORT\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "data/warehouse.duckdb, gold.fact_zone_hour, June-September 2026"
+  },
+  {
+   "label": "Method",
+   "value": "Each wet hour vs dry hours of the same month, clock hour and day type; 95% interval from 1000 resamples of rainy days (seed 667)"
+  }
+ ]
+}

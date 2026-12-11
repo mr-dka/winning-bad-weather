@@ -1,0 +1,5 @@
+duckdb==1.4.5
+pandas==2.3.3
+matplotlib>=3.7
+streamlit==1.50.0
+altair==5.5.0

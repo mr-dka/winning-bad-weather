@@ -1,0 +1,11 @@
+[client]
+toolbarMode = "viewer"
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#FF00BF"

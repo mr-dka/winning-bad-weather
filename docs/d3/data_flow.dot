@@ -1,0 +1,84 @@
+digraph data_flow {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.3, ranksep=0.7, compound=true,
+         label="Data flow (staging) diagram - Stage -> NDS -> DDS, monthly batch (python3 run.py ...)", labelloc=t,
+         fontsize=14];
+  node [shape=box, style="rounded,filled", fillcolor="#FFFFFF", fontname="Helvetica", fontsize=10];
+  edge [color="#555555", fontname="Helvetica", fontsize=9];
+
+  subgraph cluster_src {
+    label="Source systems (public HTTPS)"; style="rounded,filled"; fillcolor="#F5F5F5"; color="#BBBBBB";
+    src_fhvhv  [label="TLC HVFHV (Uber, Lyft)\nmonthly Parquet\n83,178,278 rows"];
+    src_yellow [label="TLC yellow taxi\nmonthly Parquet\n14,580,117 rows"];
+    src_green  [label="TLC green taxi\nmonthly Parquet\n172,778 rows"];
+    src_fhv    [label="TLC FHV other bases\nmonthly Parquet\n6,418,931 rows (Sep not published)"];
+    src_zone   [label="TLC taxi zone lookup\nstatic CSV, 265 zones"];
+    src_wx     [label="NOAA GHCNh Central Park\nyearly PSV, updated daily\n83,028 reports"];
+  }
+
+  subgraph cluster_stage {
+    label="Stage  (raw files + schema bronze)"; style="rounded,filled"; fillcolor="#EFEBE9"; color="#A1887F";
+    extract [label="extract.py\nHEAD check: ETag, size\nskip unchanged / not_published", shape=component];
+    raw     [label="data/raw/\nfiles exactly as published\nSHA-256 per file", shape=folder];
+    archive [label="data/raw/_archive/\nreplaced versions", shape=folder];
+    contract[label="data contract\n(sql/01_contract.sql)\nmissing required column -> quarantine", shape=diamond,
+             fillcolor="#FFF3CD"];
+    bronze  [label="bronze views\nover files that passed", shape=cylinder];
+  }
+
+  subgraph cluster_nds {
+    label="NDS  (schema silver - normalized, typed, flagged)"; style="rounded,filled"; fillcolor="#E8F5E9";
+    color="#81C784";
+    s_trips [label="silver.trips\none conformed trip table, 4 sources\nexclude_reason + warning flags", shape=cylinder];
+    s_wx    [label="silver.weather_hour\n1 row per local hour\nlatest FM15 precip (MERGE)", shape=cylinder];
+    s_rec   [label="reconciliation_silver\nsource = silver = kept + excluded", shape=note];
+  }
+
+  subgraph cluster_dds {
+    label="DDS  (schema gold - Kimball star)"; style="rounded,filled"; fillcolor="#E3F2FD"; color="#64B5F6";
+    dims   [label="8 dimensions (MERGE)\ndate, hour, zone, service (SCD2),\nrate code, payment type,\nweather hour, pay rule (SCD2)",
+            shape=cylinder];
+    f_trip [label="fact_trip\n104,165,643 rows\n1 row per completed trip", shape=cylinder, fillcolor="#FDE2E4"];
+    f_zh   [label="fact_zone_hour\nservice x zone x hour\n(built from fact_trip)", shape=cylinder, fillcolor="#FDE2E4"];
+    views  [label="metric views\nv_metrics_by_rain\nv_lyft_share_by_rain", shape=note];
+    g_rec  [label="reconciliation_gold\nsilver kept = fact_trip = zone_hour", shape=note];
+  }
+
+  subgraph cluster_ctl {
+    label="Control  (operational + technical metadata)"; style="rounded,filled"; fillcolor="#FFF8E1";
+    color="#FFB300";
+    ctl [label="load_control | load_log | schema_inventory\nschema_contract | contract_results\nsilver_build | gold_build (rule fingerprints)",
+         shape=note];
+  }
+
+  subgraph cluster_use {
+    label="Consumers"; style="rounded,filled"; fillcolor="#F3E5F5"; color="#BA68C8";
+    dq   [label="42 DQ tests\n(run.py test)", shape=component];
+    ui   [label="DuckDB UI\n(explore.py, read-only)"];
+    md   [label="MotherDuck\nwinning_bad_weather.gold\n(dims, fact_zone_hour, views)"];
+    marts[label="Pricing | Driver Ops | Rider Experience\n(dependent marts / D6 queries)"];
+  }
+
+  {src_fhvhv src_yellow src_green src_fhv src_zone src_wx} -> extract;
+  extract -> raw [label="download\nif new or restated"];
+  raw -> archive [label="restated file:\nold copy moved", style=dashed];
+  raw -> contract;
+  contract -> bronze [label="pass"];
+  bronze -> s_trips [label="type, conform,\nflag, de-duplicate"];
+  bronze -> s_wx [label="UTC -> New York,\nlatest FM15"];
+  s_trips -> s_rec [style=dotted, arrowhead=none];
+  s_trips -> dims [label="dimensions first"];
+  s_wx -> dims;
+  dims -> f_trip [label="surrogate keys,\nunknown member = 0"];
+  s_trips -> f_trip [label="kept rows only"];
+  f_trip -> f_zh [label="aggregate"];
+  f_zh -> views;
+  f_trip -> g_rec [style=dotted, arrowhead=none];
+  extract -> ctl [style=dashed, color="#FFB300"];
+  contract -> ctl [style=dashed, color="#FFB300"];
+  s_trips -> ctl [style=dashed, color="#FFB300"];
+  f_trip -> ctl [style=dashed, color="#FFB300"];
+  views -> marts;
+  f_trip -> dq [style=dashed];
+  f_trip -> ui [style=dashed];
+  views -> md [label="sql/90_publish_motherduck.sql"];
+}
